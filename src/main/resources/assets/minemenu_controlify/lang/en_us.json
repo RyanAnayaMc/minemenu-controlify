@@ -1,0 +1,8 @@
+{
+  "minemenu_controlify.category": "Mine Menu (Controlify)",
+  "controlify.binding.minemenu_controlify.openbinding": "Open Mine Menu",
+  "controlify.binding.minemenu_controlify.up": "Mine Menu Stick Up",
+  "controlify.binding.minemenu_controlify.down": "Mine Menu Stick Down",
+  "controlify.binding.minemenu_controlify.left": "Mine Menu Stick Left",
+  "controlify.binding.minemenu_controlify.right": "Mine Menu Stick Right"
+}
